@@ -35,6 +35,13 @@ This document outlines the key architectural decisions taken in the development 
 - **Class & Variable Names:** Standard Java code conventions, capitalized classes and camel case for variables.
 - **Javadoc Comments:** Javadoc Comments for all public definitions.
 
+## 8. Version Control Strategy
+- **Main Branch (`main`)**: Contains finalized code that is stable and ready for deployment.
+- **Development Branch (`development`)**: A branch derived from `main`, where new features are integrated and tested before merging into `main`.
+- **Feature Branches (e.g., `security-jwt-auth`, `database-migration`)**: Each new feature or enhancement is developed in its own branch, created from `development`. Once completed and tested, the feature branch is merged back into `development`.
+
 # TODO Describe why we made these decisions.
+
+
 
 
