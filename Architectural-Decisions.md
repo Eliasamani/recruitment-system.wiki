@@ -1,0 +1,36 @@
+# Architectural Decisions
+
+## Overview
+This document outlines the key architectural decisions taken in the development of the Recruitment System. These decisions are subject to updates as the project progresses.
+
+## 1. System Architecture
+- **Layered Architecture:** TODO Describe the layers
+- **Backend:** Implemented using Spring Boot to leverage its robust ecosystem for security, database integration, and dependency management.
+- **Frontend:** Built with React to create a dynamic and responsive user interface.
+
+## 2. Security
+- **Authentication & Authorization:** Implemented using JWT-based authentication with Spring Security.
+- **Password Encryption:** BCrypt is used for hashing user passwords to enhance security.
+- **Role-Based Access Control:** Two user roles (Recruiter, Applicant) determine access to different system functionalities.
+- **CORS Configuration:** Configured to allow frontend-backend communication securely.
+
+## 3. Database Management
+- **Database:** PostgreSQL is used for storing data persistently.
+- **Data Migration:** Existing data is migrated from the old system to maintain business continuity.
+- **Transaction Management:** Ensured to maintain data integrity, especially when handling applications.
+
+## 4. API & Controllers
+- **RESTful API:** Exposes endpoints for user authentication, registration, and job application management.
+- **Spring Controllers:** Handle HTTP requests and responses while delegating business logic to services.
+
+## 5. Logging & Error Handling
+- **Logging:** TODO Decide what to log
+
+## 6. Testing & CI/CD
+- **Unit & Integration Tests:** Written using JUnit for backend services and Jest for frontend components.
+- **Continuous Integration:** Automated testing and deployment pipeline to ensure code reliability.
+- **Deployment:** Hosted as a cloud application to ensure availability and scalability.
+
+# TODO Describe why we made these decisions.
+
+
