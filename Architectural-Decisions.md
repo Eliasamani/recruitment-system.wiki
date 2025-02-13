@@ -16,7 +16,7 @@ This document outlines the key architectural decisions taken in the development 
 
 ## 3. Database Management
 - **Database:** PostgreSQL is used for storing data persistently.
-- **Data Migration:** Existing data is migrated from the old system to maintain business continuity.
+- **Data Migration:** Existing data is migrated from the old system to maintain business continuity. (TODO find how to fill empty fields in existing data)
 - **Transaction Management:** Ensured to maintain data integrity, especially when handling applications.
 
 ## 4. API & Controllers
