@@ -31,6 +31,10 @@ This document outlines the key architectural decisions taken in the development 
 - **Continuous Integration:** Automated testing and deployment pipeline to ensure code reliability.
 - **Deployment:** Hosted as a cloud application to ensure availability and scalability.
 
+## 7. Code Conventions
+- **Class & Variable Names:** Standard Java code conventions, capitalized classes and camel case for variables.
+- **Javadoc Comments:** Javadoc Comments for all public definitions.
+
 # TODO Describe why we made these decisions.
 
 
