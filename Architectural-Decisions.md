@@ -4,7 +4,19 @@
 This document outlines the key architectural decisions taken in the development of the Recruitment System. These decisions are subject to updates as the project progresses.
 
 ## 1. System Architecture
-- **Layered Architecture:** TODO Describe the layers
+- **Layered Architecture:** 
+    - Backend:
+        - config: Config files
+        - controller: Rest controllers
+        - model: Buisness logic objects and helpers such as exceptions
+        - repository: Database repositories for communtication with database
+        - security: Security handlers
+        - service: Services related to buisness logic
+    - Frontend:
+        - Reusablecomponent: all components reused accross multiple pages
+        - View: Renders the pages
+        - Presenter: Handles logic for the pages
+
 - **Backend:** Implemented using Spring Boot to leverage its robust ecosystem for security, database integration, and dependency management.
 - **Frontend:** Built with React to create a dynamic and responsive user interface.
 
@@ -24,7 +36,10 @@ This document outlines the key architectural decisions taken in the development 
 - **Spring Controllers:** Handle HTTP requests and responses while delegating business logic to services.
 
 ## 5. Logging & Error Handling
-- **Logging:** TODO Decide what to log
+- **Logging:** 
+    - INFO: When user does normal actions such as logging in or changing applications
+    - WARNING: Something happens which shouldn't normally happen such as trying to log in with wrong password
+    - SEVERE: Program errors or trying to access restricted endpoints without authorization
 
 ## 6. Testing & CI/CD
 - **Unit & Integration Tests:** Written using JUnit for backend services and Jest for frontend components.
@@ -34,6 +49,8 @@ This document outlines the key architectural decisions taken in the development 
 ## 7. Code Conventions
 - **Class & Variable Names:** Standard Java code conventions, capitalized classes and camel case for variables.
 - **Javadoc Comments:** Javadoc Comments for all public definitions.
+- **Tab size** 4 spaces for each tab
+- **Format** Red Hat formatter for java. Typescript and Javascript language features in vscode for jS
 
 ## 8. Version Control Strategy
 - **Main Branch (`main`)**: Contains finalized code that is stable and ready for deployment.
