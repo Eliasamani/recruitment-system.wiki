@@ -36,7 +36,7 @@ This document outlines the key architectural decisions taken in the development 
 - **Spring Controllers:** Handle HTTP requests and responses while delegating business logic to services.
 
 ## 5. Logging & Error Handling
-- **Logging:** 
+- **Logging:** Logs to console and app.log in logs folder 
     - INFO: When user does normal actions such as logging in or changing applications
     - WARNING: Something happens which shouldn't normally happen such as trying to log in with wrong password
     - SEVERE: Program errors or trying to access restricted endpoints without authorization
