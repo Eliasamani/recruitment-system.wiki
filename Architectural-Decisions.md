@@ -29,7 +29,7 @@ This document outlines the key architectural decisions taken in the development 
 ## 3. Database Management
 - **Database:** PostgreSQL is used for storing data persistently.
 - **Data Migration:** Existing data is migrated from the old system to maintain business continuity. (TODO find how to fill empty fields in existing data)
-- **Transaction Management:** Ensured to maintain data integrity, especially when handling applications. Transactional with mandatory propagation on repositories to make sure they are in a service or test with a transaction. Transactional with required propagation on services to make sure it either creates a transaction or takes the transaction from tests. Tests are just default propagation, which according to the documentation should also be required, however these are not important as they will auto rollback when each test is over. Reason for service being required and not requires new is to make sure the tests hold the top transaction to enable this auto rollback
+- **Transaction Management:** Ensured to maintain data integrity, especially when handling applications. Transactional with mandatory propagation on repositories to make sure they are in a service or test with a transaction. Transactional with required propagation on services to make sure it either creates a transaction or takes the transaction from tests. Tests are just default propagation, which makes sure that they rollback all transactions after they are done.
 
 ## 4. API & Controllers
 - **RESTful API:** Exposes endpoints for user authentication, registration, and job application management.
