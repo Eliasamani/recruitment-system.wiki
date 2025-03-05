@@ -43,6 +43,7 @@ This document outlines the key architectural decisions taken in the development 
 
 ## 6. Testing & CI/CD
 - **Unit & Integration Tests:** Written using JUnit for backend services and Jest for frontend components.
+- **Using selenium for acceptance testing of the entire application
 - **Continuous Integration:** Automated testing and deployment pipeline to ensure code reliability.
 - **Deployment:** Hosted as a cloud application to ensure availability and scalability.
 
