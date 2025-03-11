@@ -59,8 +59,4 @@ This document outlines the key architectural decisions taken in the development 
 - **Development Branch (`development`)**: A branch derived from `main`, where new features are integrated and tested before merging into `main`.
 - **Feature Branches (e.g., `security-jwt-auth`, `database-migration`)**: Each new feature or enhancement is developed in its own branch, created from `development`. Once completed and tested, the feature branch is merged back into `development`.
 
-# TODO Describe why we made these decisions.
-
-
-
 
